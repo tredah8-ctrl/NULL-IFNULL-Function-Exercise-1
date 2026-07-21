@@ -1,4 +1,5 @@
 SQL NULL,IFNULL Functions EXERCISE
+
 NULL
 
 The NULL value represents missing or unknown data in a database. It is commonly used to identify incomplete records and requires special handling in SQL queries
